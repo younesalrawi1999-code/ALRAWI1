@@ -1,0 +1,22 @@
+{
+  "name": "younes-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Younes Alrawi",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "younes",
+    "alrawi",
+    "website",
+    "html",
+    "css"
+  ],
+  "author": "Younes Alrawi",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
